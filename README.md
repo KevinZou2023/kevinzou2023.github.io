@@ -1,4 +1,4 @@
-# Kai Yu Zou’s academic website
+# Kaiyu Zou’s academic website
 
 [Live site](https://kevinzou2023.github.io/) · [Printable CV](https://kevinzou2023.github.io/cv.html)
 
