@@ -224,6 +224,8 @@ h3 { font-size: 1.06rem; line-height: 1.36; font-weight: 650; }
 .cv-projects { display: grid; gap: .82rem; padding: 0; list-style: none; }
 .cv-projects a { text-decoration: none; }
 .cv-projects a:hover { text-decoration: underline; }
+.cv-honors { padding-inline-start: 1.15rem; }
+.cv-honors li + li { margin-top: .22rem; }
 
 @media (max-width: 52rem) {
   .intro { gap: 1.6rem 2rem; }
@@ -249,17 +251,21 @@ h3 { font-size: 1.06rem; line-height: 1.36; font-weight: 650; }
 
 @media print {
   @page { margin: 14mm; }
-  .cv-page { font-size: 10.5pt; color: #141414; }
+  .cv-page { font-size: 10.5pt; line-height: 1.45; color: #141414; }
   .cv-page .shell { width: 100%; max-width: none; }
   .cv-page .site-header, .skip-link, .no-print { display: none; }
-  .cv-heading { padding-block: 0 1rem; }
+  .cv-heading { padding-block: 0 .85rem; }
   .cv-heading h1 { font-size: 29pt; }
   .cv-content .section-layout {
     grid-template-columns: 8.5rem minmax(0, 1fr);
     gap: 1rem;
-    padding-block: .9rem;
+    padding-block: .68rem;
     break-inside: avoid;
   }
   .cv-content h2 { font-size: 15pt; }
+  .cv-content .timeline-row { padding-block: .64rem; }
+  .cv-content .timeline-row:first-child { padding-top: 0; }
+  .cv-content .timeline-row:last-child { padding-bottom: 0; }
+  .cv-projects { gap: .55rem; }
   .cv-page a, .cv-page p { color: #282828; }
 }
