@@ -158,7 +158,8 @@ h3 { font-size: 1.06rem; line-height: 1.36; font-weight: 650; }
 .research-list { display: grid; gap: .65rem; list-style: none; padding: 0; }
 .research-list li { display: grid; grid-template-columns: minmax(0, 15.5rem) minmax(0, 1fr); gap: .25rem .8rem; }
 .research-list strong { font-weight: 650; }
-.research-list span, .projects-list p, .timeline-row > p, .cv-content .body-copy { color: var(--muted); }
+.research-list span, .research-status, .projects-list p, .timeline-row > p, .cv-content .body-copy { color: var(--muted); }
+.research-list + .research-status { margin-top: .9rem; }
 
 .featured-project {
   display: grid;
