@@ -251,7 +251,7 @@ h3 { font-size: 1.06rem; line-height: 1.36; font-weight: 650; }
 }
 
 @media print {
-  @page { margin: 14mm; }
+  @page { margin: 12mm; }
   .cv-page { font-size: 10.5pt; line-height: 1.45; color: #141414; }
   .cv-page .shell { width: 100%; max-width: none; }
   .cv-page .site-header, .skip-link, .no-print { display: none; }
@@ -260,7 +260,7 @@ h3 { font-size: 1.06rem; line-height: 1.36; font-weight: 650; }
   .cv-content .section-layout {
     grid-template-columns: 8.5rem minmax(0, 1fr);
     gap: 1rem;
-    padding-block: .68rem;
+    padding-block: .58rem;
     break-inside: avoid;
   }
   .cv-content h2 { font-size: 15pt; }
