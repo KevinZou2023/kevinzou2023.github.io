@@ -172,6 +172,8 @@ h3 { font-size: 1.06rem; line-height: 1.36; font-weight: 650; }
   background: var(--tint);
 }
 
+.featured-project + .featured-project { margin-top: .9rem; }
+
 .project-image {
   display: block;
   width: 100%;
